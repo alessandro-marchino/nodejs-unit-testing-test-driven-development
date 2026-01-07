@@ -1,7 +1,16 @@
 module.exports = class Checkout {
-  addItemPrice(item, price) {}
-  addItem(item) {}
+  constructor() {
+    this.prices = {};
+    this.total = 0;
+  }
+
+  addItemPrice(item, price) {
+    this.prices[item] = price;
+  }
+  addItem(item) {
+    this.total += this.prices[item];
+  }
   calculateTotal() {
-    return 1;
+    return this.total;
   }
 }
