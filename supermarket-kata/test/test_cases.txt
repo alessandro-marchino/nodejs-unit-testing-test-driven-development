@@ -4,4 +4,4 @@
 - Can calculate the current total
 - Can add multiple items and calculate the correct total
 - Can apply discount rules to the total
-x Exception is thrown for item added without price
+- Exception is thrown for item added without price

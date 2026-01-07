@@ -1,0 +1,19 @@
+{
+  "name": "sinon-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.7.5",
+    "request": "^2.88.2",
+    "sinon": "^21.0.1",
+    "sinon-chai": "^4.0.1"
+  }
+}
