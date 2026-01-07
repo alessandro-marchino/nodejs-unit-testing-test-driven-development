@@ -3,5 +3,5 @@
 - Can add an item
 - Can calculate the current total
 - Can add multiple items and calculate the correct total
-x Can apply discount rules to the total
+- Can apply discount rules to the total
 x Exception is thrown for item added without price
