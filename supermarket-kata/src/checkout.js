@@ -9,6 +9,9 @@ module.exports = class Checkout {
     this.prices[item] = price;
   }
   addItem(item) {
+    if(!this.prices[item]) {
+      throw new Error(`No price defined for item ${c}`);
+    }
     if(!this.items[item]) {
       this.items[item] = 0;
     }

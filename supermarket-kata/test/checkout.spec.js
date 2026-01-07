@@ -30,5 +30,9 @@ describe('Checkout', () => {
     checkout.addItem('a');
     checkout.addItem('a');
     expect(checkout.calculateTotal()).to.equal(2)
-  })
+  });
+
+  it('throws when item added with no price', () => {
+    expect(() => checkout.addItem('c')).to.throw();
+  });
 });
